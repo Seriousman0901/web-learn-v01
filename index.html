@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的内容博客</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">
+                <span class="logo-icon">📝</span>
+                <span>我的内容博客</span>
+            </h1>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">首页</a>
+                <a href="#posts" class="nav-link">文章</a>
+                <a href="#about" class="nav-link">关于</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-emoji">🚀</div>
+            <h2 class="hero-title">欢迎来到我的博客</h2>
+            <p class="hero-subtitle">分享知识，记录成长</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="postCount">0</span>
+                    <span class="stat-label">篇文章</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">📚</span>
+                    <span class="stat-label">持续更新</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="floating-emoji">✨</div>
+            <div class="floating-emoji" style="--delay: 1s;">💡</div>
+            <div class="floating-emoji" style="--delay: 2s;">🎯</div>
+        </div>
+    </section>
+
+    <!-- Posts Section -->
+    <section class="posts-section" id="posts">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="section-icon">📰</span>
+                最新文章
+            </h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="posts-grid" id="postsGrid">
+            <!-- Posts will be loaded dynamically -->
+            <div class="loading">
+                <div class="loading-spinner"></div>
+                <p>加载中...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Post Detail Modal -->
+    <div class="modal" id="postModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <span>✕</span>
+            </button>
+            <div class="modal-header">
+                <div class="post-meta" id="modalMeta"></div>
+                <h2 class="modal-title" id="modalTitle"></h2>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Post content will be rendered here -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="modalPrev">
+                    <span>←</span> 上一篇
+                </button>
+                <button class="btn btn-primary" id="modalNext">
+                    下一篇 <span>→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="section-icon">👋</span>
+                关于
+            </h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p>欢迎来到我的个人博客！这里是我记录思考、分享知识的空间。</p>
+                <p>💡 内容涵盖技术、学习笔记、生活感悟等</p>
+                <p>✨ 希望能给你带来启发和帮助</p>
+            </div>
+            <div class="about-links">
+                <a href="#" class="about-link">
+                    <span class="link-icon">📧</span>
+                    <span>联系我</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 我的内容博客 · 用心记录</p>
+            <p class="footer-emoji">🌱 继续生长</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
