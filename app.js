@@ -66,7 +66,9 @@ class BlogApp {
     }
 
     async fetchPost(filename) {
-        const response = await fetch(filename);
+        // Encode filename for URL (handles Chinese characters and special symbols)
+        const encodedFilename = filename.split('/').map(part => encodeURIComponent(part)).join('/');
+        const response = await fetch(encodedFilename);
         if (!response.ok) return null;
         return await response.text();
     }
